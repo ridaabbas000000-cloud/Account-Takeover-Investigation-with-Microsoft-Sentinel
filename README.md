@@ -27,7 +27,7 @@ Investigate this alert and decide whether it is a true or false positive.
 |---|---|---|---|
 | 07:28 | Normal sign-in from Kochi, IN | Entra ID | Baseline location |
 | 08:10 to 08:12 | 6 failed logins from 198.51.100.88 (Frankfurt, DE) | Entra ID | Password guessing |
-| 08:14:09 | Successful sign-in after failures | Exchange Online | Initial access |
+| 08:14:09 | Successful sign-in after failures |Entra ID | Initial access |
 | 08:19:33 | Authenticator app registered in security info | Entra ID | Persistence |
 | 08:24:51 | Inbox rule forwarding to an external address | Exchange Online | Email collection |
 | 08:31:18 | Bulk download from Q4_Financials_Forecast | SharePoint Online | Data theft |
@@ -59,7 +59,7 @@ Key evidence:
 |---|---|---|---|
 | Brute force (failed logins) | Credential Access | Brute Force | T1110 |
 | Account takeover (successful sign-in) | Initial Access | Valid Accounts: Cloud Accounts | T1078.004 |
-| MFA registration (rogue authenticator app) | Persistence | Account Manipulation: Additional Cloud Credentials | T1098.005 |
+| MFA registration (rogue authenticator app) | Persistence | Account Manipulation: Account Manipulation: Device Registration | T1098.005 |
 | File access and bulk download | Collection | Data from Cloud Storage | T1530 |
 | Bulk mailbox read (`MailItemsAccessed`) | Collection | Email Collection: Remote Email Collection | T1114.002 |
 | Inbox rule: forwarding to an external address | Collection | Email Collection: Email Forwarding Rule | T1114.003 |
