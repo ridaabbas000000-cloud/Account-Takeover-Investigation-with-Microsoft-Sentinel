@@ -76,6 +76,12 @@ Key evidence:
 4. Delete both malicious inbox rules (forwarding and delete "security alert").
 5. For the email sent at 08:52: identify the recipient, send a notice not to open the attachment, and block or purge the email.
 
+## Repository Structure
+
+* [`README.md`](README.md) — Executive summary, alert triage workflow, MITRE ATT&CK mapping, badges, and Tier 2 escalation notes.
+* [`Incident Report for accounttakeover.pdf`](Incident%20Report%20for%20accounttakeover.pdf) — Formal Tier 1 alert triage report for `finance.lead@corp.local` (`198.51.100.88`, True Positive).
+* [`KQL Investigation Queries.pdf`](KQL%20Investigation%20Queries.pdf) — KQL validation, timeline reconstruction, and scope-verification queries against `atoevents_CL`.
+
 ## 👤 Author
 
 **Rida Abbas**
